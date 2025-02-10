@@ -117,4 +117,13 @@ Next, you'll need to edit the EBT-Site configuration.
 You won't be able to view your new website until you have configured it correctly.
 See [EBT site configuration](#/wiki/design/config).
 
+### Add DNS CNAME Record
+On the website of your DNS provider, add a CNAME record
+for your new subdomain (e.g., "ru.sc-voice.net")
+with a target of "sc-voice.github.io" if you are creating an language-specific website in the "sc-voice.net" domain.
+
+You can also have an entire domain name for your new website (e.g., "dhammaregen.net"), in which case you will need to consult the relevant documentation of Github Pages and of your own DNS provider.
+
+
+
 
