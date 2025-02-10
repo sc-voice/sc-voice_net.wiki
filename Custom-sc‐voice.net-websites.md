@@ -1,4 +1,4 @@
-### Custom sc-voice.net websites
+### Overview
 
 SC-Voice.net supports the creation of language-specific websites
 dedicated to the study of Early Buddhist Texts (EBTs) 
@@ -23,9 +23,10 @@ Although these websites share the SC-Voice.net web servers for searches,
 EBT retrieval and audio generation, each language-specific website repository
 is responsible for maintaining, publishing and producing its own content.
 
+### Instructions
 Following are instructions on how to create a new language-specific SC-Voice.net website.
 
-### Github Account
+#### Github Account
 
 To create a language-specific ${appName} website, you'll need a
 [Github account](https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-new-github-account) (Note: a free account is fine).
@@ -35,7 +36,7 @@ SC-Voice.net API servers with other websites,
 the new website will also have its own content
 intended for a specific language community.
 
-### Create an Organizational Account
+#### Create an Organizational Account
 
 For collaborative administration,
 you new website will need a Github
@@ -71,8 +72,6 @@ button, and choose <kbd>Create new repository</kbd>.
 
 <img src="https://ebt-site.sc-voice.net/img/use-this-template.png" />. 
 
-### Configure new repository
-
 After clicking <kbd>Create new repository</kbd>,
 you'll see a new webpage form for you to fill out:
 
@@ -83,8 +82,18 @@ you'll see a new webpage form for you to fill out:
 1. Review your form entries
 1. When ready, click ```Create repository from template```
 
-We now need to enable Github pages for your new repository.
+We now need to configure your new repository.
 
+### Configure new repository
+Navigate to your new Github repository.
+
+1. Select the `ebt-config.mjs` file
+1. Click edit to update the following fields:
+* **appName** change EBT-Site to your actual website name (e.g., ru.sc-voice.net)
+* **multilingual** change `false` to your language code in quotes (e.g., `"ru"`)
+* **github.account** change `sc-voice` to your organizational account
+* **github.repository** change `ebt-site3` to your new repository name (e.g., `"ru_sc-voice_net"`)
+ 
 ### Enable Github pages
 
 Navigate to your new repository and click <kbd>Settings</kbd>.
