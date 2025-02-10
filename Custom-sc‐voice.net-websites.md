@@ -1,4 +1,4 @@
-### Language-specific websites
+### Custom sc-voice.net websites
 
 SC-Voice.net supports the creation of language-specific websites
 dedicated to the study of Early Buddhist Texts (EBTs) 
@@ -10,12 +10,12 @@ Existing custom language-specific sc-voice.net website
 include:
 
 * [ebt-site.sc-voice.net](https://ebt-site.sc-voice.net): the sample website of the template repository.
-* [sc-voice.net](httsp://sc-voice.net): multilinguaal SC-Voice.net
-* [Dhammarage.net](httsp://dhammaregen.net): DE SC-Voice.net
-* [es.sc-voice.net](httsp://es.sc-voice.net): ES SC-Voice.net
-* [fr.sc-voice.net](httsp://fr.sc-voice.net): FR SC-Voice.net
-* [pt.sc-voice.net](httsp://pt.sc-voice.net): PT SC-Voice.net
-* [ru.sc-voice.net](httsp://ru.sc-voice.net): RU SC-Voice.net
+* [sc-voice.net](https://sc-voice.net): multilingual SC-Voice.net
+* [Dhammaregen.net](https://dhammaregen.net): DE SC-Voice.net
+* [es.sc-voice.net](https://es.sc-voice.net): ES SC-Voice.net
+* [fr.sc-voice.net](https://fr.sc-voice.net): FR SC-Voice.net
+* [pt.sc-voice.net](https://pt.sc-voice.net): PT SC-Voice.net
+* [ru.sc-voice.net](https://ru.sc-voice.net): RU SC-Voice.net
 
 Each language-specific SC-Voice.net website is based on its own Github repository
 in its own Github organizational account.
@@ -56,9 +56,9 @@ Then select <kbd>General</kbd> and scroll down to
 _Workflow Permissions_.
 Update workflow permissions as follows:
 
-<a href="https://ebt-site.sc-voice.net/img/account-settings.png">
+<a href="https://raw.githubusercontent.com/sc-voice/ebt-site3/refs/heads/main/public/img/account-settings.png">
   <img style="height: 50%"
-    src="https://ebt-site.sc-voice.net/img/account-settings.png" />
+    src="https://raw.githubusercontent.com/sc-voice/ebt-site3/refs/heads/main/public/img/account-settings.png" />
 </a>
 
 Click <kbd>Save</kbd> to update your workflow permissions.
