@@ -115,7 +115,7 @@ Also verify that your repository has the following settings for
 
 Next, you'll need to edit the EBT-Site configuration.
 You won't be able to view your new website until you have configured it correctly.
-See [EBT site configuration](#/wiki/design/config).
+See [EBT site configuration](https://ebt-vue3.sc-voice.net/#/wiki/design/config); for further customizing see [Design for EBT sites](https://ebt-vue3.sc-voice.net/#/wiki/design/toc).
 
 ### Add DNS CNAME Record
 On the website of your DNS provider, add a CNAME record
